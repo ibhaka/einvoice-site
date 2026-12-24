@@ -1,4 +1,5 @@
 :root{color-scheme:light dark;--bg:#eff3f3;--ink:#13222b;--soft:#4c5d66;--brand:#0d5659;--line:#c9d4d4}
+@media print{header,footer{display:none}}
 @media(prefers-color-scheme:dark){:root{--bg:#0f181d;--ink:#e9efef;--soft:#a6b6bb;--brand:#6cc5bf;--line:#364850}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}

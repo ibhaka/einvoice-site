@@ -7,33 +7,50 @@
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<header><strong>Fakturelo</strong><nav aria-label="Language"><a href="../pl/privacy.html" lang="pl" hreflang="pl">Polski</a><a href="../de/privacy.html" lang="de" hreflang="de">Deutsch</a><a href="../es/privacy.html" lang="es" hreflang="es">Español</a><span aria-current="true">English</span></nav></header>
+<header><strong>Fakturelo</strong><nav aria-label="Language"><a href="../pl/privacy.html" lang="pl" hreflang="pl">Polski</a><a href="../de/privacy.html" lang="de" hreflang="de">Deutsch</a><span aria-current="true">English</span><a href="../es/privacy.html" lang="es" hreflang="es">Español</a><a href="../uk/privacy.html" lang="uk" hreflang="uk">Українська</a><a href="../tr/privacy.html" lang="tr" hreflang="tr">Türkçe</a></nav></header>
 <main>
 <h1>Privacy policy</h1>
-<p class="date">Effective 22 December 2026</p>
+<p class="date">Version 2.0 · Effective 24 December 2026</p>
 <h2>In short</h2>
-<p>Fakturelo keeps your invoices, customers and business details only on your phone, in an encrypted database. We run no server, you create no account and we do not see your data. The app has no ads, no analytics and no tracking.</p>
-<h2>Who is responsible</h2>
-<p>İbrahim Halil Kalkan, email: <a href="mailto:ihk.apps@icloud.com">ihk.apps@icloud.com</a>.</p>
-<p>You, as the business owner, are the controller of the customer data on your invoices. We have no access to it.</p>
-<h2>What is stored on the phone</h2>
-<p>Business details (name, address, tax number, bank account), customers, items, documents, payments, the change log, received e-invoices and settings.</p>
-<p>For businesses in Poland: the KSeF certificate and private key are kept in the secure storage of the system (Keychain or Android Keystore). They are not part of backups and are never sent to us.</p>
-<h2>When data leaves the phone</h2>
-<p>KSeF (businesses in Poland only): the app connects to KSeF when you issue an invoice that must go there, and when you test the connection, check a status or request a certificate. It sends the invoice over an encrypted connection straight from your phone to the system of the Polish Ministry of Finance, as the law requires. The Head of the National Revenue Administration is responsible for processing there.</p>
-<p>Sharing: when you share a PDF, an XML file, an export or a backup, you choose the recipient.</p>
-<p>Purchases: subscriptions are handled by the Apple App Store or Google Play. We receive the purchase confirmation without payment details. We do not learn who the buyer is.</p>
-<p>The app makes no other connections.</p>
-<h2>Permissions</h2>
-<p>The app does not ask for location, contacts, camera or microphone. It opens a file only when you choose it.</p>
-<h2>Retention and deletion</h2>
-<p>Data stays on the phone until you delete it. Issued invoices cannot be deleted one by one, because the law requires you to keep them. Uninstalling the app deletes the data on the phone. Make a backup or an export first.</p>
-<p>Depending on your settings, an iPhone may include the encrypted database in your iCloud backup. The key stays on the device. On Android this device backup is switched off for the app.</p>
-<p>Invoices sent to KSeF remain in KSeF as provided by law.</p>
-<h2>Your rights</h2>
-<p>Under the GDPR you have the right of access, rectification, erasure, restriction, portability and objection. Because the data is on your phone, you exercise most of these rights in the app itself. If you email us, we use your message only to reply. Support emails are handled through Apple iCloud Mail and deleted at most twelve months later, or earlier on request. You may complain to your data protection authority.</p>
-<h2>Changes</h2>
-<p>If the app ever processes data differently, we will change this policy before releasing that version.</p>
+<p>Fakturelo keeps your invoices, customers and business details on your phone. We run no server, you create no account, and we cannot see your data. The app has no ads, no analytics and no tracking. Some data goes from your phone straight to others when you use certain functions, above all to the Polish e-invoice system KSeF. This policy says when and to whom.</p>
+<h2>1. Who is responsible</h2>
+<p>İbrahim Halil Kalkan, email <a href="mailto:ihk.apps@icloud.com">ihk.apps@icloud.com</a>. We develop the app in Türkiye. We have no data protection officer, because the law does not require one here.</p>
+<p><strong>You are the controller of the personal data on your invoices,</strong> for example the data of your customers, contacts and suppliers. We have no access to it and process it neither for ourselves nor on your behalf. We are the controller only of the data in section 4 and of our website (section 9).</p>
+<h2>2. What is on your phone</h2>
+<p>In an encrypted database: your business details (name, address, tax numbers, bank account, email, phone, logo), customers, items, documents and their files, payments, received invoices, recurring invoices and the log of changes.</p>
+<p>In the secure storage of the system (iPhone: Keychain, Android: Keystore): the key of the database and, for businesses in Poland, the KSeF certificates with their private keys. They are not part of the backup you make in the app. If you turn on “Look for new invoices while the app is closed”, a second copy of the keys on an iPhone can also be read by the app while the screen is locked. Turning it off deletes the copy.</p>
+<p>Outside the encrypted database, protected by the phone itself: app settings (language, appearance, reminders), the status of your subscription with the identifier of the purchase, a draft of a message to us, and a few dates and counters about your use, such as days of use, the last error, the number of accepted invoices and the end of a trial. They decide when the app shows the subscription or asks for a rating, and they stay on the phone. If you turn on the total in the widget, the unpaid amount and the number of invoices are stored there as well. Planned reminders are held by the phone; they contain the invoice number and dates, never names or amounts.</p>
+<p>When you share a file, the app writes it unencrypted to temporary storage and deletes it about one minute after sharing. If the app is closed before that, the file can stay there until the system clears it.</p>
+<h2>3. When data leaves your phone</h2>
+<p><strong>KSeF (businesses in Poland).</strong> The app connects to KSeF, the system of the Polish Ministry of Finance, when you issue an invoice that goes there, send it again, check its status, test the connection, request a certificate or fetch invoices. KSeF receives the invoice with all its contents, your NIP, and your certificate with the data in it, such as your name. It never receives the private key. Invoices that are waiting are sent automatically while the app is open. An invoice for a private person is sent only if you choose this. After you have fetched received invoices for the first time, the app looks for new ones while it is open, normally every three hours; after a failed attempt it tries again sooner. If you import customers from KSeF, the app reads your own invoices of about the last year. If you turn on the check while the app is closed, it also looks then, but sends no invoices. The Head of the Polish National Revenue Administration is responsible for KSeF. Invoices stay there as long as Polish law provides.</p>
+<p><strong>Register of VAT payers (businesses in Poland).</strong> When you tap “Find details by NIP”, the app sends that number and the date to the public register of the Polish Ministry of Finance and receives the name, address and VAT status.</p>
+<p><strong>App store.</strong> Apple or Google handles the subscription under its own privacy policy. When it starts, the app asks the store whether a subscription is active. We receive no payment details and do not learn your name. On Android, Google’s payment component can also send technical data about its own operation to Google. The rating window belongs to the store; the app does not see what you enter.</p>
+<p><strong>Sharing.</strong> When you share a PDF, an XML file, an export or a backup, you choose the recipient. PDFs and exports are not encrypted. A calendar entry you create for a due date contains the customer’s name and the amount. What you copy goes to the clipboard of the phone.</p>
+<p><strong>Backup of the phone.</strong> Depending on your settings, an iPhone includes the encrypted database and the app settings in your iCloud backup. The key of the database stays on the device. <strong>An iCloud backup therefore cannot bring your invoices to a new phone. Use the backup in the app.</strong> On Android this device backup is switched off for the app.</p>
+<p>As with every internet connection, the operator of the service sees your IP address. The app makes no other connections.</p>
+<h2>4. What reaches us</h2>
+<p><strong>Your emails.</strong> Your address, your message and, if you add them, the app version, phone system, on Android the phone model, country, language and the screen or error code. The error screen puts the app version and an error text into the email by itself; you can delete them. We use them to answer you (Art. 6(1)(b) GDPR) and to be able to prove what we answered (Art. 6(1)(f) GDPR). Please do not send invoices, customer data, passwords or certificates.</p>
+<p><strong>Crash reports and statistics of the stores.</strong> If you have allowed your phone to share data with app developers, Apple or Google gives us crash reports and usage figures without your name. The stores also show us numbers of downloads and sales. We use them to find faults (Art. 6(1)(f) GDPR). You can turn this off in the settings of your phone.</p>
+<p><strong>Reviews.</strong> If you write a review, we see it with the name you use in the store and can answer it publicly. We do this to help users (Art. 6(1)(f) GDPR).</p>
+<p>You are not obliged to give us any of this data. Without an email we cannot answer you.</p>
+<h2>5. Recipients and countries</h2>
+<p>Our mailbox is run by Apple (iCloud Mail). Apple may store emails in the EU, the USA and other countries. We read them in Türkiye. For Türkiye there is no adequacy decision of the European Commission. If you write to us, your message reaches us there because you send it to us. We sell no data and give none to anyone else, unless the law requires it.</p>
+<h2>6. How long, and how to delete</h2>
+<p>Data on your phone stays until you delete it. You can delete customers, items and drafts in the app. Issued documents, including quotes, received invoices and the log of changes cannot be deleted one by one. This protects records that the law requires you to keep.</p>
+<p><strong>Uninstalling the app deletes the database. Make a backup or an export first.</strong> On an iPhone, the system can keep entries of the Keychain after the app is removed. Therefore, before you uninstall, remove the KSeF certificate: Settings › KSeF certificate › Remove certificates from this phone.</p>
+<p>We delete support emails no later than twelve months after the matter is closed, or earlier if you ask. We do not copy crash reports, statistics or reviews; they stay visible for as long as the store keeps them. We cannot delete invoices in KSeF.</p>
+<h2>7. Security</h2>
+<p>The database is encrypted, connections use HTTPS, and invoices for KSeF are encrypted once more. Backups made in the app are protected by your password. No protection is complete: use a screen lock, keep the system up to date and store backups safely.</p>
+<h2>8. Permissions</h2>
+<p>The app does not ask for location, contacts, camera or microphone. It opens a file only when you choose it. It asks for permission to show notifications only when you turn on reminders or the check while the app is closed, or start a free trial if the store offers one.</p>
+<h2>9. No tracking, and our website</h2>
+<p>We use no advertising identifier, create no profiles and make no automated decisions about you. Our website sets no cookies. It is hosted by GitHub (USA), which logs the IP addresses of visitors for security. The legal basis is our interest in a secure website (Art. 6(1)(f) GDPR). We do not store these logs; GitHub decides how long it keeps them.</p>
+<h2>10. Age</h2>
+<p>The app is for businesses. It is not intended for anyone under 18, and we do not knowingly receive data from children.</p>
+<h2>11. Your rights</h2>
+<p>You have the right of access, rectification, erasure, restriction and data portability. <strong>You can object to processing that is based on legitimate interests.</strong> Because your data is on your phone, you exercise most of these rights in the app itself. For the data in section 4 and for our website, write to <a href="mailto:ihk.apps@icloud.com">ihk.apps@icloud.com</a>. We answer within one month, free of charge. You can complain to a data protection authority, for example in Poland the President of the Personal Data Protection Office (UODO), in Germany the authority of your federal state, or in Türkiye the Personal Data Protection Authority (KVKK).</p>
+<h2>12. Changes and languages</h2>
+<p>If the app is going to process data differently, we change this policy before releasing that version. The number and date of the version are at the top. The policy exists in six languages with the same contents. If they differ, the version more favourable to you applies.</p>
 </main>
 <footer><nav><a href="../en/privacy.html">Privacy policy</a><a href="../en/terms.html">Terms of use</a><a href="../en/support.html">Support</a></nav><p>The app is not made by, and not connected to, any public authority. It does not give tax advice.</p></footer>
 </body>
